@@ -27,7 +27,7 @@ function digitarTexto() {
     const elemento = document.querySelector(".texto-digitando");
     if (!elemento) return;
 
-    const frases = ["Estudante de Engenharia de Software", "Futuro Desenvolvedor", "Apaixonado por tecnologia"];
+    const frases = ["Engenharia de Software"];
     let indiceFrase = 0;
     let indiceLetra = 0;
     let apagando = false;
