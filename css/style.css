@@ -421,7 +421,7 @@ a {
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 560px) {
     .botao-menu {
         display: block;
     }
@@ -442,7 +442,9 @@ a {
     .menu.aberto {
         display: flex;
     }
+}
 
+@media (max-width: 768px) {
     .inicio {
         flex-direction: column-reverse;
         text-align: center;
